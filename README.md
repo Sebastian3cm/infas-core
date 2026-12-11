@@ -4,7 +4,7 @@
 
 ## Download (immer die neueste Version)
 
-Noch keine Version veröffentlicht. Sobald es eine gibt:
+Aktuell: **Testversion 0.1.0** – noch nicht für den Echtbetrieb.
 
 - **Mac** (Intel + Apple Silicon): [INFAS-CORE-Mac.dmg](https://github.com/Sebastian3cm/infas-core/releases/latest/download/INFAS-CORE-Mac.dmg) – beim ersten Öffnen Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“
 - **Windows**: [INFAS-CORE-Setup.exe](https://github.com/Sebastian3cm/infas-core/releases/latest/download/INFAS-CORE-Setup.exe) – bei der SmartScreen-Warnung „Weitere Informationen“ → „Trotzdem ausführen“
